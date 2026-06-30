@@ -57,7 +57,7 @@ public class BaseClass{
 		{
 			WebDriverManager.chromedriver().setup();
 			driver = new ChromeDriver();
-			System.out.println("------------" + Brow +" Lanunch Successfully ------");
+			System.out.println("------------" + Brow +" Lanunch Successfully Browser------");
 		}
 		else if(Brow.equalsIgnoreCase("Edge"))
 		{
