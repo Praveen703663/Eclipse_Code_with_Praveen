@@ -35,7 +35,7 @@ public class BaseClass{
 	@BeforeSuite
 	public void BfConfig()
 	{
-		System.out.println("-------Database Connection Successfull not connected---------");
+		System.out.println("-------Database Connection Successfull connected---------");
 		
 	}
 	
