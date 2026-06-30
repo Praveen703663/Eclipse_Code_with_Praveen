@@ -74,7 +74,7 @@ public class BaseClass{
 			
 		} else 
 		{
-			System.out.println("Invalid Browser name ");
+			System.out.println("Invalid Browser name Print ");
 		}
 		
 		wUtil.maximizewindow(driver);
